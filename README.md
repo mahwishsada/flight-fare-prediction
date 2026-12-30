@@ -63,4 +63,4 @@ ruff check .
 
 ## License
 
-No license has been declared. Add a license before reusing or redistributing this project.
+The project code is licensed under the [MIT License](LICENSE). The CSV is not covered by that code license; its upstream source and license were not provided. Check those terms before reusing or redistributing the dataset.
