@@ -16,7 +16,7 @@ The source file is included at [`data/flights_raw.csv`](data/flights_raw.csv) an
 
 `Airline`, `Date_of_Journey`, `Source`, `Destination`, `Route`, `Dep_Time`, `Arrival_Time`, `Duration`, `Total_Stops`, `Additional_Info`, and `Price`.
 
-The repository owner supplied this file and confirmed authorization to publish it here. Its upstream source and license were not provided; check those terms before reusing or redistributing it elsewhere. The model pipeline does not require `Route` or `Arrival_Time`.
+The repository owner confirms they control this dataset and have licensed it under the repository's MIT License. The model pipeline does not require `Route` or `Arrival_Time`.
 
 ## Setup
 
@@ -63,4 +63,4 @@ ruff check .
 
 ## License
 
-The project code is licensed under the [MIT License](LICENSE). The CSV is not covered by that code license; its upstream source and license were not provided. Check those terms before reusing or redistributing the dataset.
+The [MIT License](LICENSE) covers both the project code and the supplied CSV dataset.
