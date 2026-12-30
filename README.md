@@ -8,15 +8,15 @@ An educational, end-to-end project for estimating domestic Indian flight fares a
 - A reusable, tested Python preprocessing and model-evaluation pipeline.
 - A command-line entry point and GitHub Actions checks.
 
-The notebook reports a linear-regression test MAE of about ₹2,011 and R² of 0.560, compared with a ₹3,662 mean-fare baseline MAE. These are results recorded in the supplied notebook, not a fresh reproduction: the source CSV was not supplied, so the exact dataset and results cannot be verified from this repository alone.
+On the included dataset, the seeded linear-regression pipeline reproduces a test MAE of about ₹2,011 and R² of 0.560, compared with a ₹3,662 mean-fare baseline MAE.
 
 ## Dataset
 
-The project expects a local `flights_raw.csv` with these columns:
+The source file is included at [`data/flights_raw.csv`](data/flights_raw.csv) and contains 10,683 rows with these columns:
 
-`Airline`, `Date_of_Journey`, `Source`, `Destination`, `Dep_Time`, `Duration`, `Total_Stops`, `Additional_Info`, and `Price`.
+`Airline`, `Date_of_Journey`, `Source`, `Destination`, `Route`, `Dep_Time`, `Arrival_Time`, `Duration`, `Total_Stops`, `Additional_Info`, and `Price`.
 
-The original notebook also reads `Route` and `Arrival_Time` for exploration. The model pipeline does not require either column. The dataset is intentionally not committed; add it locally as `data/flights_raw.csv` (ignored by Git). Obtain it from a source whose terms permit your use and redistribution, and document that source and license before publishing the data.
+The repository owner supplied this file and confirmed authorization to publish it here. Its upstream source and license were not provided; check those terms before reusing or redistributing it elsewhere. The model pipeline does not require `Route` or `Arrival_Time`.
 
 ## Setup
 
@@ -36,7 +36,7 @@ python -m pip install -e ".[notebook]"
 
 ## Evaluate the model
 
-After placing the CSV at `data/flights_raw.csv`, run:
+Run the evaluation against the included CSV:
 
 ```bash
 flight-fare-evaluate --data data/flights_raw.csv
